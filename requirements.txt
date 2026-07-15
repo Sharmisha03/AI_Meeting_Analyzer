@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+gradio
+requests
+google-genai
+python-multipart
